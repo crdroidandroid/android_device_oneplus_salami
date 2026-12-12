@@ -2,6 +2,7 @@
 bluetooth.device.default_name=OnePlus 11 5G
 
 # Graphics
+ro.surface_flinger.refresh_rate_overlay_node=/sys/kernel/oplus_display/test_te
 ro.surface_flinger.set_idle_timer_ms=250
 ro.surface_flinger.set_touch_timer_ms=300
 
